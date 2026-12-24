@@ -1,0 +1,4 @@
+1 xa christmas-hope/Voices.xa 1 0
+1 xa christmas-hope/Inst.xa 1 1
+1 xa waa-hoo/Voices.xa 1 2
+1 xa waa-hoo/Inst.xa 1 3

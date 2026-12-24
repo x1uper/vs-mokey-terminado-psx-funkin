@@ -44,6 +44,13 @@ typedef enum
 	StageId_Fresh,
 	StageId_DadBattle,
 	StageId_Tutorial,
+	StageId_Boy,
+	StageId_AhHyuck,
+	StageId_DilanNoises,
+	StageId_Krimah,
+	StageId_ChristmasHope,
+	StageId_WaaHoo,
+	StageId_Yekom,
 	
 	StageId_Max
 } StageId;

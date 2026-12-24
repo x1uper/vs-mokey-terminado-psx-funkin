@@ -2,6 +2,9 @@ name: ISO
 
 on: [push, pull_request, workflow_dispatch]
 
+permissions:
+  contents: write
+
 jobs:
   build:
     name: Psy-Q build
@@ -9,7 +12,7 @@ jobs:
 
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4
 
     - name: Install dependencies
       uses: awalsh128/cache-apt-pkgs-action@latest
@@ -19,7 +22,7 @@ jobs:
 
     - name: Restore FFmpeg
       id: cache-ffmpeg
-      uses: actions/cache/restore@v3
+      uses: actions/cache/restore@v4
       with:
         path: ffmpeg
         key: ffmpeg-6.0
@@ -38,7 +41,7 @@ jobs:
     - name: Cache FFmpeg
       if: steps.cache-ffmpeg.outputs.cache-hit != 'true'
       id: save-ffmpeg
-      uses: actions/cache/save@v3
+      uses: actions/cache/save@v4
       with:
         path: ffmpeg
         key: ffmpeg-6.0
@@ -57,7 +60,7 @@ jobs:
 
     - name: Restore PsyQ
       id: cache-psyq
-      uses: actions/cache/restore@v3
+      uses: actions/cache/restore@v4
       with:
         path: mips/psyq
         key: psyq
@@ -69,32 +72,52 @@ jobs:
         wget http://psx.arthus.net/sdk/Psy-Q/psyq-4_7-converted-light.zip
         unzip psyq-4_7-converted-light.zip
         mv psyq-4_7-converted psyq
-        wget https://archive.org/download/psyq-sdk/PSYQ_SDK.zip/psyq%2Fcdgen%2FLCNSFILE%2FLICENSEA.DAT -O psyq/LICENSEA.DAT
-        
+        wget "https://archive.org/download/psyq-sdk/PSYQ_SDK.zip/psyq%2Fcdgen%2FLCNSFILE%2FLICENSEA.DAT" -O psyq/LICENSEA.DAT
+
     - name: Cache PsyQ
       if: steps.cache-psyq.outputs.cache-hit != 'true'
       id: save-psyq
-      uses: actions/cache/save@v3
+      uses: actions/cache/save@v4
       with:
         path: mips/psyq
         key: psyq
-        
+
     - name: Compile tools
       run: |
         make -f Makefile.tools
         mv ./mips/psyq/LICENSEA.DAT licensea.dat
-              
+
     - name: Compile PSXFunkin
       run: |
         sed -i 's/\/\/#define RELEASE_MODE/#define RELEASE_MODE/' src/configuration.h
         make -f Makefile.assets
         make
         mkpsxiso -y funkin.xml
-      
+
     - name: Upload Artifact
-      uses: actions/upload-artifact@master
+      uses: actions/upload-artifact@v4
       with:
-        name: PSXFunkin Potage Engine
+        name: PSXFunkin-Vs-Mokey
         path: |
           funkin.bin
           funkin.cue
+
+    - name: Publish GitHub Release
+      if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        gh release delete vs-mokey-1.0.0 --yes --cleanup-tag || true
+        gh release create vs-mokey-1.0.0 funkin.bin funkin.cue \
+          --title "Vs Mokey PSX Funkin" \
+          --latest \
+          --notes "$(cat <<'EOF'
+        ISO de PSX Funkin con las canciones de Vs Mokey en Story Mode y Freeplay.
+
+        - Week 2 (WEEK BOI): Boy, Ah Hyuck, Dilan Noises
+        - Week 3 (WEEK KRIMAH): Krimah, Christmas Hope, Waa Hoo
+        - Week 4 (YEKOM): Yekom
+
+        Archivos: funkin.bin + funkin.cue. Cárgalos en DuckStation, PCSX-Redux o una PS1 real.
+        EOF
+        )"

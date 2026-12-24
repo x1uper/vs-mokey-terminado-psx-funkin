@@ -12,6 +12,20 @@ all: \
 	iso/characters/gf/main.arc \
 	iso/characters/gf/speaker.tim \
 	iso/stages/week1/back.arc \
+	iso/stages/whitebackground/back.arc \
+	iso/characters/mokey/main.arc \
+	iso/stages/whitebackground/back.arc \
+	iso/characters/grooby/main.arc \
+	iso/stages/whitebackground/back.arc \
+	iso/characters/dilan/main.arc \
+	iso/stages/krima/back.arc \
+	iso/characters/mokrimah/main.arc \
+	iso/stages/krampus/back.arc \
+	iso/characters/krampus/main.arc \
+	iso/stages/waahoo/back.arc \
+	iso/characters/waahoo/main.arc \
+	iso/stages/creepy/back.arc \
+	iso/characters/creepy/main.arc \
 
 iso/%.tim: iso/%.png
 	tools/funkintimpak/funkintimpak $@ $<
@@ -33,6 +47,28 @@ iso/characters/gf/main.arc: iso/characters/gf/gf0.tim iso/characters/gf/gf1.tim 
 
 # Week 1
 iso/stages/week1/back.arc: iso/stages/week1/back0.tim iso/stages/week1/back1.tim
+
+# Mokey
+iso/characters/mokey/main.arc: iso/characters/mokey/idle0.tim iso/characters/mokey/idle1.tim iso/characters/mokey/left.tim iso/characters/mokey/down.tim iso/characters/mokey/up.tim iso/characters/mokey/right.tim
+iso/stages/whitebackground/back.arc: iso/stages/whitebackground/back0.tim iso/stages/whitebackground/back1.tim
+
+iso/characters/grooby/main.arc: iso/characters/grooby/idle0.tim iso/characters/grooby/idle1.tim iso/characters/grooby/left.tim iso/characters/grooby/down.tim iso/characters/grooby/up.tim iso/characters/grooby/right.tim
+iso/stages/whitebackground/back.arc: iso/stages/whitebackground/back0.tim iso/stages/whitebackground/back1.tim
+
+iso/characters/dilan/main.arc: iso/characters/dilan/idle0.tim iso/characters/dilan/idle1.tim iso/characters/dilan/left.tim iso/characters/dilan/down.tim iso/characters/dilan/up.tim iso/characters/dilan/right.tim
+iso/stages/whitebackground/back.arc: iso/stages/whitebackground/back0.tim iso/stages/whitebackground/back1.tim
+
+iso/characters/mokrimah/main.arc: iso/characters/mokrimah/idle0.tim iso/characters/mokrimah/idle1.tim iso/characters/mokrimah/left.tim iso/characters/mokrimah/down.tim iso/characters/mokrimah/up.tim iso/characters/mokrimah/right.tim
+iso/stages/krima/back.arc: iso/stages/krima/back0.tim iso/stages/krima/back1.tim
+
+iso/characters/krampus/main.arc: iso/characters/krampus/idle0.tim iso/characters/krampus/idle1.tim iso/characters/krampus/left.tim iso/characters/krampus/down.tim iso/characters/krampus/up.tim iso/characters/krampus/right.tim
+iso/stages/krampus/back.arc: iso/stages/krampus/back0.tim iso/stages/krampus/back1.tim
+
+iso/characters/waahoo/main.arc: iso/characters/waahoo/idle0.tim iso/characters/waahoo/idle1.tim iso/characters/waahoo/left.tim iso/characters/waahoo/down.tim iso/characters/waahoo/up.tim iso/characters/waahoo/right.tim
+iso/stages/waahoo/back.arc: iso/stages/waahoo/back0.tim iso/stages/waahoo/back1.tim
+
+iso/characters/creepy/main.arc: iso/characters/creepy/idle0.tim iso/characters/creepy/idle1.tim iso/characters/creepy/left.tim iso/characters/creepy/down.tim iso/characters/creepy/up.tim iso/characters/creepy/right.tim
+iso/stages/creepy/back.arc: iso/stages/creepy/back0.tim iso/stages/creepy/back1.tim
 
 clean:
 	echo "Cleaning .arc and .tim files:"
