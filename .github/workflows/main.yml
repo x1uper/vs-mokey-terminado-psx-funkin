@@ -69,16 +69,17 @@ jobs:
         GH_TOKEN: ${{ github.token }}
       run: |
         gh release delete vs-mokey-1.0.0 --yes --cleanup-tag || true
-        gh release create vs-mokey-1.0.0 funkin.bin funkin.cue \
+        gh release delete vs-mokey-1.1.0 --yes --cleanup-tag || true
+        gh release create vs-mokey-1.1.0 funkin.bin funkin.cue \
           --title "Vs Mokey PSX Funkin" \
           --latest \
           --notes "$(cat <<'EOF'
         ISO de PSX Funkin con las canciones de Vs Mokey en Story Mode y Freeplay.
 
         - Week 2 (WEEK BOI): Boy, Ah Hyuck, Dilan Noises
-        - Week 3 (WEEK KRIMAH): Krimah, Christmas Hope, Waa Hoo
-        - Week 4 (YEKOM): Yekom
+        - Week 3 (WEEK KRIMAH): Krimah, Waa Hoo
 
-        Archivos: funkin.bin + funkin.cue. Cárgalos en DuckStation, PCSX-Redux o una PS1 real.
+        Christmas Hope y Yekom fueron quitadas.
+        Archivos: funkin.bin + funkin.cue.
         EOF
         )"

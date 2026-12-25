@@ -86,22 +86,10 @@
 				<file name = "3.1n.cht" type = "data" source = "iso/songs/krimah/krimah.cht"/>
 				<file name = "3.1h.cht" type = "data" source = "iso/songs/krimah/krimah-hard.cht"/>
 
-				<file name = "back2.arc" type = "data" source = "iso/stages/krampus/back.arc"/>
-				<file name = "3.2e.cht" type = "data" source = "iso/songs/christmas-hope/christmas-hope-easy.cht"/>
-				<file name = "3.2n.cht" type = "data" source = "iso/songs/christmas-hope/christmas-hope.cht"/>
-				<file name = "3.2h.cht" type = "data" source = "iso/songs/christmas-hope/christmas-hope-hard.cht"/>
-
-				<file name = "back3.arc" type = "data" source = "iso/stages/waahoo/back.arc"/>
-				<file name = "3.3e.cht" type = "data" source = "iso/songs/waa-hoo/waa-hoo-easy.cht"/>
-				<file name = "3.3n.cht" type = "data" source = "iso/songs/waa-hoo/waa-hoo.cht"/>
-				<file name = "3.3h.cht" type = "data" source = "iso/songs/waa-hoo/waa-hoo-hard.cht"/>
-			</dir>
-			<!-- Mokey week 4 assets -->
-			<dir name = "week4">
-				<file name = "back1.arc" type = "data" source = "iso/stages/creepy/back.arc"/>
-				<file name = "4.1e.cht" type = "data" source = "iso/songs/yekom/yekom-easy.cht"/>
-				<file name = "4.1n.cht" type = "data" source = "iso/songs/yekom/yekom.cht"/>
-				<file name = "4.1h.cht" type = "data" source = "iso/songs/yekom/yekom-hard.cht"/>
+				<file name = "back2.arc" type = "data" source = "iso/stages/waahoo/back.arc"/>
+				<file name = "3.2e.cht" type = "data" source = "iso/songs/waa-hoo/waa-hoo-easy.cht"/>
+				<file name = "3.2n.cht" type = "data" source = "iso/songs/waa-hoo/waa-hoo.cht"/>
+				<file name = "3.2h.cht" type = "data" source = "iso/songs/waa-hoo/waa-hoo-hard.cht"/>
 			</dir>
 			<!-- Character assets -->
 			<dir name = "char">
@@ -123,12 +111,8 @@
 				<file name = "dilan.arc" type = "data" source = "iso/characters/dilan/main.arc"/>
 				<file name = "mokrimah.chr" type = "data" source = "iso/characters/mokrimah/mokrimah.chr"/>
 				<file name = "mokrimah.arc" type = "data" source = "iso/characters/mokrimah/main.arc"/>
-				<file name = "krampus.chr" type = "data" source = "iso/characters/krampus/krampus.chr"/>
-				<file name = "krampus.arc" type = "data" source = "iso/characters/krampus/main.arc"/>
 				<file name = "waahoo.chr" type = "data" source = "iso/characters/waahoo/waahoo.chr"/>
 				<file name = "waahoo.arc" type = "data" source = "iso/characters/waahoo/main.arc"/>
-				<file name = "creepy.chr" type = "data" source = "iso/characters/creepy/creepy.chr"/>
-				<file name = "creepy.arc" type = "data" source = "iso/characters/creepy/main.arc"/>
 
 				<!-- Girlfriend assets -->
 				<file name = "gf.chr" type = "data" source = "iso/characters/gf/gf.chr"/>
@@ -164,7 +148,6 @@
 				<file name = "mk1.mus" type = "xa" source = "iso/songs/mk1.mus"/>
 				<file name = "mk2.mus" type = "xa" source = "iso/songs/mk2.mus"/>
 				<file name = "mk3.mus" type = "xa" source = "iso/songs/mk3.mus"/>
-				<file name = "mk4.mus" type = "xa" source = "iso/songs/mk4.mus"/>
 			</dir>
 			
 			<!-- Dummy sectors -->

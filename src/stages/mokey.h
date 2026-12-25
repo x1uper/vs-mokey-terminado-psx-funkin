@@ -13,6 +13,4 @@ StageBack *Back_Boy_New(void);
 StageBack *Back_AhHyuck_New(void);
 StageBack *Back_DilanNoises_New(void);
 StageBack *Back_Krimah_New(void);
-StageBack *Back_ChristmasHope_New(void);
 StageBack *Back_WaaHoo_New(void);
-StageBack *Back_Yekom_New(void);

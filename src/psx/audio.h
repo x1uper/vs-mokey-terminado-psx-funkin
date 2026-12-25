@@ -19,7 +19,6 @@ typedef enum
   XA_Mk1, //MK1.XA
   XA_Mk2, //MK2.XA
   XA_Mk3, //MK3.XA
-  XA_Mk4, //MK4.XA
   
   XA_Max,
 } XA_File;
@@ -42,10 +41,7 @@ typedef enum
   XA_DilanNoises,
   XA_Krimah,
   //MK3.XA
-  XA_ChristmasHope,
   XA_WaaHoo,
-  //MK4.XA
-  XA_Yekom,
   
   XA_TrackMax,
 } XA_Track;

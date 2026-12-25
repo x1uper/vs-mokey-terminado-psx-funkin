@@ -84,6 +84,4 @@ StageBack *Back_Boy_New(void) { return Back_Mokey_New("\\WEEK2\\BACK1.ARC;1"); }
 StageBack *Back_AhHyuck_New(void) { return Back_Mokey_New("\\WEEK2\\BACK2.ARC;1"); }
 StageBack *Back_DilanNoises_New(void) { return Back_Mokey_New("\\WEEK2\\BACK3.ARC;1"); }
 StageBack *Back_Krimah_New(void) { return Back_Mokey_New("\\WEEK3\\BACK1.ARC;1"); }
-StageBack *Back_ChristmasHope_New(void) { return Back_Mokey_New("\\WEEK3\\BACK2.ARC;1"); }
-StageBack *Back_WaaHoo_New(void) { return Back_Mokey_New("\\WEEK3\\BACK3.ARC;1"); }
-StageBack *Back_Yekom_New(void) { return Back_Mokey_New("\\WEEK4\\BACK1.ARC;1"); }
+StageBack *Back_WaaHoo_New(void) { return Back_Mokey_New("\\WEEK3\\BACK2.ARC;1"); }

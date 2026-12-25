@@ -724,8 +724,7 @@ void Menu_Tick(void)
 				{NULL, StageId_Tutorial, "TUTORIAL", {"TUTORIAL", NULL, NULL}},
 				{"1", StageId_Bopeebo, "DADDY DEAREST", {"BOPEEBO", "FRESH", "DADBATTLE"}},
 				{"2", StageId_Boy, "WEEK BOI", {"BOY", "AH HYUCK", "DILAN NOISES"}},
-				{"3", StageId_Krimah, "WEEK KRIMAH", {"KRIMAH", "CHRISTMAS HOPE", "WAA HOO"}},
-				{"4", StageId_Yekom, "YEKOM", {"YEKOM", NULL, NULL}},
+				{"3", StageId_Krimah, "WEEK KRIMAH", {"KRIMAH", "WAA HOO", NULL}},
 			};
 			
 			//Initialize page
@@ -861,9 +860,7 @@ void Menu_Tick(void)
 				{StageId_AhHyuck, 0xFF0AFF00, "AH HYUCK", 4},
 				{StageId_DilanNoises, 0xFF005DFF, "DILAN NOISES", 5},
 				{StageId_Krimah, 0xFF9271FD, "KRIMAH", 6},
-				{StageId_ChristmasHope, 0xFF9271FD, "CHRISTMAS HOPE", 7},
 				{StageId_WaaHoo, 0xFFAF3737, "WAA HOO", 8},
-				{StageId_Yekom, 0xFF330032, "YEKOM", 9},
 			};
 			
 			//Initialize page

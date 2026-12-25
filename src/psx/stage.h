@@ -48,9 +48,7 @@ typedef enum
 	StageId_AhHyuck,
 	StageId_DilanNoises,
 	StageId_Krimah,
-	StageId_ChristmasHope,
 	StageId_WaaHoo,
-	StageId_Yekom,
 	
 	StageId_Max
 } StageId;
